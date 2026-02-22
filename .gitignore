@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings (optional but common)
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
